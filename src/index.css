@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+html, body, #root { height: 100%; }
+
+
+.blob {
+  width: 1200px;
+  aspect-ratio: 1;
+  clip-path: shape(from 89.36% 67.27%,curve to 82.24% 78.08% with 89.73% 75.21%,curve to 70.48% 88.09% with 74.76% 80.96%,curve to 58.37% 92.88% with 66.20% 95.23%,curve to 43.17% 91.87% with 50.54% 90.54%,curve to 30.41% 88.10% with 35.81% 93.20%,curve to 20.18% 78.15% with 25.01% 83.00%,curve to 8.59% 68.09% with 15.36% 73.29%,curve to 3.57% 54.89% with 1.82% 62.88%,curve to 7.86% 40.07% with 5.33% 46.89%,curve to 13.87% 26.99% with 10.39% 33.25%,curve to 23.65% 17.41% with 17.35% 20.73%,curve to 35.57% 7.65% with 29.94% 14.08%,curve to 49.20% 2.10% with 41.19% 1.21%,curve to 63.20% 8.18% with 57.21% 3.00%,curve to 74.27% 17.81% with 69.20% 13.36%,curve to 83.78% 27.44% with 79.34% 22.26%,curve to 89.15% 39.38% with 88.23% 32.63%,curve to 89.54% 52.74% with 90.08% 46.14%,curve to 89.36% 67.27% with 88.99% 59.33%);
+}
+
+.Intro{
+  background:  url("./Images/close-up-doctor-checking-cat-s-belly.webp");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+
+
+
+h1,h2,h3,h4,h5,h6{
+  font-family: "Aleo", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+a,p {
+  font-family: "Archivo", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
