@@ -20,13 +20,12 @@ const Contact = () => {
       trigger:".heading",
       start:"top 80%",
       end:"top center",
-      markers:true
     }
   })
 
-       gsap.from(".element-left", {
-        x: -40,
-        opacity: 0,
+       gsap.to(".element-left", {
+        x: 0,
+        opacity: 1,
         duration: 1.1,
         stagger: 0.2,
         ease: "power2.out",
@@ -37,7 +36,7 @@ const Contact = () => {
       });
     },[])
   return (
-    <section 
+    <section id="Contact"
       className="w-full px-4 sm:px-10 lg:px-24 py-32 overflow-hidden" // Light background
     >
       <div className="max-w-7xl mx-auto">
@@ -57,11 +56,11 @@ const Contact = () => {
           
           {/* LEFT: Contact Information Block */}
           <div className="space-y-10 ">
-            <h3 className="text-3xl element-left font-bold text-gray-800">Quick Contact Details</h3>
+            <h3 className="text-3xl element-left -translate-x-20 opacity-0 font-bold text-gray-800">Quick Contact Details</h3>
 
             <div className="space-y-6 ">
               {/* Address */}
-              <div className="flex element-left items-start space-x-4">
+              <div className="flex element-left -translate-x-20 opacity-0 items-start space-x-4">
                 <FaMapMarkerAlt className="text-3xl text-green-600 flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-bold text-xl text-gray-700">Location</h4>
@@ -70,7 +69,7 @@ const Contact = () => {
               </div>
 
               {/* Phone */}
-              <div className="flex element-left  items-start space-x-4">
+              <div className="flex element-left -translate-x-20 opacity-0 items-start space-x-4">
                 <FaPhone className="text-3xl text-green-600 flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-bold text-xl text-gray-700">Call Us</h4>
@@ -79,7 +78,7 @@ const Contact = () => {
               </div>
 
               {/* Email */}
-              <div className="flex element-left items-start  space-x-4">
+              <div className="flex element-left -translate-x-20 opacity-0 items-start  space-x-4">
                 <FaEnvelope className="text-3xl text-green-600 flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-bold text-xl text-gray-700">Email</h4>
@@ -90,7 +89,7 @@ const Contact = () => {
 
             {/* Opening Hours */}
             <div className="pt-6 border-t border-gray-200">
-              <div className="flex items-start element-left space-x-4">
+              <div className="flex items-start element-left -translate-x-20 opacity-0 space-x-4">
                 <FaClock className="text-3xl text-green-600 flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-bold text-xl text-gray-700 mb-3">Opening Hours</h4>

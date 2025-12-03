@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-// Assuming you have some placeholder image for client avatars if you wanted to add them
-// import avatar1 from "../Images/avatar1.jpg"; 
-// import avatar2 from "../Images/avatar2.jpg"; 
+import avatar1 from "../Images/african-american-man-wearing-round-glasses.webp"; 
+import avatar2 from "../Images/african-girl-blue-shirt-smiling-posing-with-crossed-arms.webp"; 
+import avatar3 from "../Images/portrait-confident-business-woman-standing-with-her-arms-folded.webp"; 
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -11,17 +11,17 @@ const testimonialsData = [
   {
     quote: "The team at [Clinic Name] saved my dog when I thought all hope was lost. They are compassionate, professional, and truly care about your pets.",
     author: "Sarah K.",
-    // avatar: avatar1, // Uncomment and add if you have avatar images
+     avatar: avatar1, 
   },
   {
     quote: "I love bringing my cat here for her wellness checks. Everyone is friendly, and they always take the time to explain things.",
     author: "Mark D.",
-    // avatar: avatar2, // Uncomment and add if you have avatar images
+    avatar: avatar2, 
   },
   {
     quote: "Exceptional care and a truly comforting environment. Our pet's health has never been better since we joined [Clinic Name].",
     author: "Jessica L.",
-    // avatar: avatar3, // Example for a third testimonial
+    avatar: avatar3, 
   },
 ];
 
@@ -39,7 +39,6 @@ useEffect(()=>{
       trigger:sectionRef.current,
       start:"top 80%",
       end:"top center",
-      markers:true
     }
   })
 
@@ -53,7 +52,6 @@ useEffect(()=>{
       trigger:".heading",
       start:"top 80%",
       end:"top center",
-      markers:true
     }
   })
 },[])
@@ -93,13 +91,13 @@ useEffect(()=>{
               </p>
               
               <div className="flex items-center">
-                {/* {testimonial.avatar && ( // Uncomment if you use avatars
+                 {testimonial.avatar && ( // Uncomment if you use avatars
                   <img
                     src={testimonial.avatar}
                     alt={testimonial.author}
                     className="w-12 h-12 rounded-full mr-4 object-cover border-2 border-green-200"
                   />
-                )} */}
+                )} 
                 <div>
                   <p className="font-semibold text-green-700 text-lg">{testimonial.author}</p>
                   {/* Optional: Add a title/location for the author */}

@@ -25,9 +25,10 @@ const Hero = () => {
         ease: "power2.out",
       }, "-=0.6")
       // Animate button
-      .from(".hero-btn", {
-        scale: 0.8,
-        opacity: 0,
+      .to(".hero-btn", {
+        scale: 1,
+        opacity: 1
+        ,
         duration: 0.8,
         ease: "back.out(1.7)",
       }, "-=0.5")
@@ -52,7 +53,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section ref={heroRef} className="relative min-h-[85vh] flex items-center px-10 md:px-20 overflow-hidden">
+    <section ref={heroRef} className="relative gap-12 lg:gap-0 min-h-[85vh] flex lg:flex-row flex-col items-center p-10 md:px-20 overflow-hidden">
       
       <div className="w-full md:w-1/2 space-y-6 md:pr-10">
         <h1 className="hero-heading text-4xl md:text-6xl font-extrabold text-gray-700 leading-tight">
@@ -65,8 +66,7 @@ const Hero = () => {
           Expert veterinary care, compassionate service, and holistic health solutions for your furry, feathered, and scaly friends.
         </p>
 
-       <a 
-  className="hero-btn relative z-20 inline-block bg-green-700 px-6 py-3 text-white font-semibold rounded-lg hover:bg-green-600 transition shadow"
+       <a className="hero-btn scale-50 opacity-0 relative z-20 inline-block bg-green-700 px-6 py-3 text-white font-semibold rounded-lg hover:bg-green-600 transition shadow"
   href="#"
 >
   Learn more
@@ -74,7 +74,7 @@ const Hero = () => {
 
       </div>
 
-      <div className="hidden md:flex w-1/2 justify-center">
+      <div className="md:flex w-full lg:w-1/2 justify-center">
         <img 
           src={heroImage} 
           alt="Veterinary illustration"  
