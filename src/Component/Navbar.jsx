@@ -4,7 +4,7 @@ import React, { useState } from "react";
 const Navbar = () => {
   const [isClicked, setIsClicked] = useState(false);
   return (
-    <nav className="w-full nav p-2 lg:p-6 bg-white text-black nav z-50 sticky top-0 gap-[22vw] mt-0 flex justify-center items-center">
+    <nav className="w-full nav py-2 px-12 lg:p-6 bg-white text-black nav z-50 sticky top-0 gap-[22vw] mt-0 flex justify-center items-center">
             <a href="/">
             <h4 className="lg:text-2xl text-xl text-green-600 font-extrabold flex items-center">
             Dr. Mohammed

@@ -68,21 +68,21 @@ const Services = () => {
   return (
     <section
       id="Services"
-      className="py-28 px-1 lg:px-20 flex flex-col items-center relative overflow-hidden"
+      className="py-28 px-6 lg:px-20 flex flex-col items-center relative overflow-x-hidden"
     >
       {/* Hero Images */}
       <div className="relative w-full flex justify-center mb-24">
         <img
           src={image2}
-          className="w-[16rem] absolute left-image left-[30%] opacity-0 -rotate-12 drop-shadow-lg rounded-xl"
+          className="w-[16rem] hidden lg:block absolute left-image left-[30%] opacity-0 -rotate-12 drop-shadow-lg rounded-xl"
         />
         <img
           src={image1}
-          className="w-[22rem] relative z-10 drop-shadow-2xl rounded-xl"
+          className="lg:w-[22rem] w-full relative z-10 drop-shadow-2xl rounded-xl"
         />
         <img
           src={image2}
-          className="w-[16rem] right-image absolute right-[30%] opacity-0 rotate-12 drop-shadow-lg rounded-xl"
+          className="w-[16rem] hidden lg:block right-image absolute z-40 lg:z-10 right-[30%] opacity-0 rotate-12 drop-shadow-lg rounded-xl"
         />
       </div>
 

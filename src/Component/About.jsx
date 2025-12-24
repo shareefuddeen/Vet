@@ -59,7 +59,7 @@ const About = () => {
   },[])
 
   return (
-    <section id="About" className="min-h-screen w-full px-4 sm:px-10 lg:px-24 py-32 bg-gray-50 flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+    <section id="About" className="min-h-screen w-full px-4 sm:px-10 lg:px-24 py-32 bg-gray-50 flex flex-col lg:flex-row items-center gap-12 lg:gap-20 overflow-x-hidden">
       
       <div className="w-full lg:w-1/2 order-2 lg:order-1">
         <img
@@ -82,7 +82,7 @@ const About = () => {
 
         <div className="space-y-6">
           <p className="text-lg elements translate-x-40 opacity-0 text-gray-700 leading-relaxed border-l-4 border-green-500 pl-4 italic">
-            At <span className="font-bold text-green-600">Dr. Mohammed veterinary consult</span>, we treat every pet like family. 
+            At <span className="font-bold text-green-600">Dr. vet. veterinary consult</span>, we treat every pet like family. 
             Our team delivers exceptional medical care with warmth, patience, and a genuine love for animals.
           </p>
           <div className="flex justify-between gap-6 pt-4 border-t border-gray-200">

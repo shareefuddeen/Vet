@@ -36,7 +36,7 @@ const Footer = () => {
           {/* 1. Clinic Identity & Contact */}
           <div className="col-span-2 md:col-span-2 lg:col-span-2 space-y-4">
             <h3 className="text-2xl font-bold text-white">
-              [Your Vet Clinic Name]
+              Dr. vet.
             </h3>
             <p className="text-white text-sm leading-relaxed max-w-sm">
               Dedicated to providing compassionate and high-quality care for your beloved pets.
@@ -109,11 +109,9 @@ const Footer = () => {
         {/* Bottom Bar / Copyright */}
         <div className="mt-6 text-center text-white text-sm">
           <p>
-            &copy; {new Date().getFullYear()} [Your Vet Clinic Name]. All Rights Reserved.
+            &copy; {new Date().getFullYear()} Dr. vet. All Rights Reserved.
           </p>
-          <p className="mt-1">
-            Built with ❤️ using React and Tailwind CSS.
-          </p>
+         
         </div>
       </div>
     </footer>

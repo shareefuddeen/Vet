@@ -53,7 +53,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section ref={heroRef} className="relative gap-12 lg:gap-0 min-h-[85vh] flex lg:flex-row flex-col items-center p-10 md:px-20 overflow-hidden">
+    <section ref={heroRef} className="relative gap-12 lg:gap-0 min-h-[85vh] flex lg:flex-row flex-col items-center p-10 md:px-20 overflow-x-hidden">
       
       <div className="w-full md:w-1/2 space-y-6 md:pr-10">
         <h1 className="hero-heading text-4xl md:text-6xl font-extrabold text-gray-700 leading-tight">

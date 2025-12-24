@@ -19,7 +19,7 @@ const testimonialsData = [
     avatar: avatar2, 
   },
   {
-    quote: "Exceptional care and a truly comforting environment. Our pet's health has never been better since we joined [Clinic Name].",
+    quote: "Exceptional care and a truly comforting environment. Our pet's health has never been better since we joined Dr. vet..",
     author: "Jessica L.",
     avatar: avatar3, 
   },
@@ -59,8 +59,7 @@ useEffect(()=>{
 
   return (
     <section 
-      className="w-full px-4 sm:px-10 lg:px-24 py-24  overflow-hidden" // Subtle gradient background
-    >
+      className="w-full px-4 sm:px-10 lg:px-24 py-24 overflow-x-hidden" >
       <div className="max-w-6xl mx-auto">
         {/* Section Heading */}
         <div  className="text-center scale-50 translate-y-20 opacity-0 heading mb-16">

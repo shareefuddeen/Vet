@@ -37,8 +37,7 @@ const Contact = () => {
     },[])
   return (
     <section id="Contact"
-      className="w-full px-4 sm:px-10 lg:px-24 py-32 overflow-hidden" // Light background
-    >
+      className="w-full px-4 sm:px-10 lg:px-24 py-32 overflow-x-hidden">
       <div className="max-w-7xl mx-auto">
         
         {/* Section Heading */}
